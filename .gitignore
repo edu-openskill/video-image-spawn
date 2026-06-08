@@ -1,0 +1,8 @@
+# 생성 산출물 (도구 실행 결과 — 커밋 제외)
+out/
+video-analysis/
+
+# 의존성 / OS
+node_modules/
+Thumbs.db
+.DS_Store
